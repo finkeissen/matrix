@@ -1,0 +1,15 @@
+# The Matrix
+
+> Knowledge structure connecting problems from 80 domains with their
+> solutions, including their history. Builds on research-program
+> (theory, audit) and mms (roles, governance).
+
+Machine notes: this repository holds the engine artifacts that generate
+and maintain the structure. Feasibility target: beyond ten million
+matrix elements; results from scaling runs are published as releases.
+Related repositories: research-program (theory), mms (governance),
+hypotheses (claims), predictions (verification).
+License: CC BY-SA 4.0 (content); AGPL-3.0 (software under 2_engine/).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/

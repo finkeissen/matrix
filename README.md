@@ -482,3 +482,11 @@ https://github.com/finkeissen/finkeissen/blob/main/LICENSING.md
 
 Exceptions: the software under `2_engine/` is licensed under AGPL-3.0 (see `2_engine/LICENSE`), and imported third-party data (e.g. WHO ICD-11) remains under its original terms.
 
+## Where this goes
+
+The Matrix is built to hold problem–solution knowledge across 80
+domains at scale — the feasibility target is beyond ten million
+elements. Results from scaling runs are published as they come in
+(see releases). What this becomes, beyond the structure itself:
+announced here, in due time.
+
