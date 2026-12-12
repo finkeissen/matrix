@@ -100,3 +100,4 @@ __pycache__/
 *.zip
 *.log
 *.bak
+*.env
