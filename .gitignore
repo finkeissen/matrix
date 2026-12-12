@@ -93,3 +93,10 @@ foundation/CHANGE-NOTES.md
 # --------------------------------------------------
 **/icd11_enriched_ultra_flat.jsonl*
 **/icd11_archive_only.note.md
+
+# Bereinigung 12.12.2026: Build-Reste und Binärkopien nicht im Repo (Dateien bleiben lokal)
+__pycache__/
+*.pyc
+*.zip
+*.log
+*.bak

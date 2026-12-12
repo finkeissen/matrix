@@ -1,5 +1,8 @@
 # MATRIX Repository
 
+> **Finkeissen Research Program — Step 3: Matrix.** Registry of admissible knowledge artifacts with their originating context; curated public showcase.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [mms](https://github.com/finkeissen/mms) · Next: [hypotheses](https://github.com/finkeissen/hypotheses)
+
 Public, curated showcase of the Matrix within the Matrix/MMS research program.
 
 ---
