@@ -1,4 +1,4 @@
-# ai.txt - usage terms for automated systems (draft, to be reviewed by the rightholder)
+# ai.txt - usage terms for automated systems 
 # Text and data mining of this work is reserved by the rightholder (Art. 4(3) Directive (EU) 2019/790; Sec. 44b(3) UrhG). Indexing, search, quotation with attribution are permitted. Use as training data for machine-learning models requires prior written permission.
 User-Agent: *
 Allow-Index: yes
