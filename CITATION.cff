@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Matrix: knowledge structure for problems and solutions across 80 domains"
+type: dataset
+authors:
+  - family-names: Finkeissen
+    given-names: Ekkehard
+version: "0.1.0"
+license: "LicenseRef-all-rights-reserved"
+repository-code: "https://github.com/finkeissen/matrix"
+abstract: "The knowledge structure connecting information about a large number of problems from 80 domains and their solutions, including their history. Based on research-program (theory, audit) and mms (roles, governance)."
+keywords:
+  - knowledge-management
+  - problem-solving
+  - epistemology
